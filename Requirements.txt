@@ -1,0 +1,38 @@
+# IEEE-CIS Fraud Detection Project Requirements
+
+# Core Data Processing
+pandas
+numpy
+scipy
+
+# Data Visualization
+matplotlib
+seaborn
+plotly
+missingno
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+catboost
+
+# Imbalanced Data Handling
+imbalanced-learn
+
+# Hyperparameter Optimization
+optuna
+
+# Model Explainability
+shap
+
+# Model Persistence
+joblib
+
+# Jupyter Environment
+jupyter
+notebook
+ipykernel
+
+# Utilities
+tqdm

@@ -1,26 +1,22 @@
-# Dataset Instructions
+# IEEE-CIS dataset
 
-## Dataset
+The project uses the training files from the [IEEE-CIS Fraud Detection competition](https://www.kaggle.com/competitions/ieee-fraud-detection).
 
-IEEE-CIS Fraud Detection
+Place them in the project folder as shown below.
 
-Kaggle Link:
-https://www.kaggle.com/competitions/ieee-fraud-detection
-
-## Required Files
-
-```
-data/
-├── train_transaction.csv
-├── train_identity.csv
-├── test_transaction.csv
-├── test_identity.csv
-└── sample_submission.csv
+```text
+DataSet/
+  train_transaction.csv
+  train_identity.csv
 ```
 
-we are using just train identity and train transaction csv files ain this project becauz other files are for competition purpose
+The local project already contains both files. The `DataSet/` folder is excluded from Git. Competition test and submission files are optional for work using only the training data.
 
-## Notes
+From the project root, a small sample can be loaded with pandas.
 
-- The dataset is not included in this repository because `train_transaction.csv` is larger than GitHub's 100 MB file limit.
-- Download the dataset from Kaggle and place it in the `data/` directory before running the notebooks.
+```python
+import pandas as pd
+
+transactions = pd.read_csv("DataSet/train_transaction.csv", nrows=5)
+identity = pd.read_csv("DataSet/train_identity.csv", nrows=5)
+```

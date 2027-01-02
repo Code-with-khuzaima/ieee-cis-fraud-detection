@@ -146,37 +146,6 @@
 
 # 
 
-# ```
-
-# ieee-cis-fraud-detection/
-
-# │
-
-# ├── docs/
-
-# ├── data/
-
-# ├── notebooks/
-
-# ├── src/
-
-# ├── models/
-
-# ├── reports/
-
-# ├── images/
-
-# ├── README.md
-
-# └── requirements.txt
-
-# ```
-
-# 
-
-# \---
-
-# 
 
 # \## Project Status
 
